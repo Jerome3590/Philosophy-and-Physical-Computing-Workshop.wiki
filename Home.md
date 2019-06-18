@@ -9,3 +9,5 @@ https://b-ok.org/book/3601053/8cee06
 
 https://stats.stackexchange.com/questions/230897/causal-markov-condition-simple-explanation
 
+https://library.bayesia.com/display/FAQ/Markov+Blankets
+
