@@ -11,3 +11,5 @@ https://stats.stackexchange.com/questions/230897/causal-markov-condition-simple-
 
 https://library.bayesia.com/display/FAQ/Markov+Blankets
 
+https://plato.stanford.edu/entries/causation-probabilistic/
+
