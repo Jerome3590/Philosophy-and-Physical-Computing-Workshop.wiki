@@ -3,6 +3,8 @@ Welcome to the Philosophy-and-Physical-Computing-Workshop wiki!
 Nice links:
 http://www.svms.org/srm/
 
+https://math.stackexchange.com/questions/948888/when-to-use-total-probability-rule-and-bayes-theorem#949027
+
 https://b-ok.org/book/3601053/8cee06
 
 
