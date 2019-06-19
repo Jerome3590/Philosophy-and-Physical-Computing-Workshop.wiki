@@ -16,7 +16,8 @@ https://plato.stanford.edu/entries/causation-probabilistic/
 
 https://link.springer.com/article/10.1007/s10670-017-9882-6
 
-Center for Causal Discovery (CCD) Week Long Workshop/n
+Center for Causal Discovery (CCD) Week Long Workshop
+
 https://www.ccd.pitt.edu/video-tutorials/
 
 
